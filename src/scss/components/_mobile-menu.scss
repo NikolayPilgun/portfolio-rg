@@ -1,0 +1,85 @@
+@use '../base/variables' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background-color: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    visibility 0s linear 0.3s;
+
+  @media (min-width: $breakpoint-md) {
+    display: none;
+  }
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  background-color: $color-bg;
+  /* Панель сдвигается целиком по X. */
+  transform: translateX(100%);
+  transition:
+    transform 0.3s ease,
+    visibility 0s linear 0.3s;
+  visibility: hidden;
+  /* Явно фиксируем слой на всё время жизни анимации. */
+  will-change: transform;
+
+  @media (min-width: $breakpoint-md) {
+    display: none;
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding: 96px $container-padding-mobile 40px;
+    /* Содержимое статично — буквы не двигаются. */
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__link {
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: $color-text-secondary;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+}
+
+body.is-menu-open {
+  overflow: hidden;
+
+  .overlay {
+    opacity: 1;
+    visibility: visible;
+    transition:
+      opacity 0.3s ease,
+      visibility 0s linear 0s;
+  }
+
+  .menu {
+    transform: translateX(0);
+    visibility: visible;
+    transition:
+      transform 0.3s ease,
+      visibility 0s linear 0s;
+  }
+}

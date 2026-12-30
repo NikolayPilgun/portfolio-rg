@@ -2,12 +2,58 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.png" type="image/png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio-rg</title>
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <title>Robert Garcia — Front-End Developer</title>
+    <meta
+      name="description"
+      content="Sydney based front-end developer passionate about building accessible and user friendly websites."
+    />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="index.html" class="header__logo" aria-label="Robert Garcia — home">
+          Robert Garcia
+        </a>
+
+        <button
+          class="header__burger"
+          id="burger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+
+        <nav class="header__nav" aria-label="Main navigation">
+          <ul class="header__list">
+            <li><a class="header__link" href="index.html#work">Work</a></li>
+            <li><a class="header__link" href="about.html">About</a></li>
+            <li><a class="header__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="overlay" data-overlay></div>
+
+    <nav class="menu" id="nav" aria-label="Mobile navigation" inert>
+      <div class="menu__inner">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="index.html#work">Work</a></li>
+          <li><a class="menu__link" href="about.html">About</a></li>
+          <li><a class="menu__link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- секции на следующих шагах -->
+    </main>
+
+    <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>
