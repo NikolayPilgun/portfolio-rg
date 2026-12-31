@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <title>About — Robert Garcia</title>
+    <meta
+      name="description"
+      content="About Robert Garcia — Sydney based front-end developer with a Mechanical Engineering background, focused on accessibility."
+    />
+  </head>
+  <body class="page-about">
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="index.html" class="header__logo" aria-label="Robert Garcia — home">
+          Robert Garcia
+        </a>
+
+        <button
+          class="header__burger"
+          id="burger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+
+        <nav class="header__nav" aria-label="Main navigation">
+          <ul class="header__list">
+            <li><a class="header__link" href="index.html#work">Work</a></li>
+            <li><a class="header__link" href="about.html" aria-current="page">About</a></li>
+            <li><a class="header__link" href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="overlay" data-overlay></div>
+
+    <nav class="menu" id="nav" aria-label="Mobile navigation" inert>
+      <div class="menu__inner">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="index.html#work">Work</a></li>
+          <li><a class="menu__link" href="about.html" aria-current="page">About</a></li>
+          <li><a class="menu__link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section class="about-page" aria-labelledby="about-page-title">
+        <div class="container about-page__inner">
+          <div class="about-page__content">
+            <p class="about-page__eyebrow">About me</p>
+            <h1 class="about-page__title" id="about-page-title">
+              I’m Robert Garcia, a Sydney-based front-end developer.
+            </h1>
+
+            <p class="about-page__text">
+              I’m a front-end developer based in Sydney, passionate about building accessible and
+              user friendly websites. I have a Mechanical Engineering background and like to focus
+              on accessibility when developing — from semantics and keyboard navigation to colour
+              contrast.
+            </p>
+
+            <p class="about-page__text">
+              Over the past few years I have worked on landing pages, blogs and e-commerce
+              prototypes, turning designs into clean, responsive interfaces. I enjoy the small
+              details: layout, motion and the way a page feels in the hand.
+            </p>
+
+            <div class="about-page__actions">
+              <a class="btn btn--primary" href="index.html#contact">Contact me</a>
+              <a
+                class="about-page__resume"
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Download resume
+              </a>
+            </div>
+          </div>
+
+          <div class="about-page__media">
+            <img
+              class="about-page__photo"
+              src="/images/about1.png"
+              alt="Robert Garcia with arms crossed"
+              width="600"
+              height="700"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="capabilities" aria-labelledby="capabilities-title">
+        <div class="container">
+          <h2 class="capabilities__title" id="capabilities-title">My Capabilities</h2>
+
+          <ul class="capabilities__list">
+            <li class="capability">
+              <img
+                class="capability__icon"
+                src="/icons/design.svg"
+                alt=""
+                width="32"
+                height="32"
+              />
+              <div class="capability__body">
+                <h3 class="capability__title">Design</h3>
+                <p class="capability__text">
+                  Working closely with designers, turning mockups into accurate, responsive layout.
+                </p>
+              </div>
+            </li>
+
+            <li class="capability">
+              <img
+                class="capability__icon"
+                src="/icons/development.svg"
+                alt=""
+                width="32"
+                height="32"
+              />
+              <div class="capability__body">
+                <h3 class="capability__title">Development</h3>
+                <p class="capability__text">
+                  Semantic HTML, modern CSS and vanilla JavaScript. Clean component structure, no
+                  frameworks.
+                </p>
+              </div>
+            </li>
+
+            <li class="capability">
+              <img
+                class="capability__icon"
+                src="/icons/responsive.svg"
+                alt=""
+                width="32"
+                height="32"
+              />
+              <div class="capability__body">
+                <h3 class="capability__title">Responsive</h3>
+                <p class="capability__text">
+                  Mobile-first layouts that scale smoothly from 320px to large desktop screens.
+                </p>
+              </div>
+            </li>
+
+            <li class="capability">
+              <img
+                class="capability__icon"
+                src="/icons/accessible.svg"
+                alt=""
+                width="32"
+                height="32"
+              />
+              <div class="capability__body">
+                <h3 class="capability__title">Accessibility</h3>
+                <p class="capability__text">
+                  Keyboard navigation, focus states, semantic markup and proper contrast as a
+                  baseline.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="experience" aria-labelledby="experience-title">
+        <div class="container">
+          <h2 class="experience__title" id="experience-title">My Experience</h2>
+
+          <ol class="experience__list">
+            <li class="experience__item">
+              <p class="experience__years">2023 — Present</p>
+              <div class="experience__body">
+                <h3 class="experience__role">Front-end Developer</h3>
+                <p class="experience__company">Freelance · Sydney</p>
+                <p class="experience__text">
+                  Building accessible marketing sites and prototypes for small clients.
+                </p>
+              </div>
+            </li>
+
+            <li class="experience__item">
+              <p class="experience__years">2022 — 2023</p>
+              <div class="experience__body">
+                <h3 class="experience__role">Front-end Developer</h3>
+                <p class="experience__company">World News</p>
+                <p class="experience__text">
+                  Rebuilt the news homepage with CSS Grid, focusing on layout performance and
+                  readability.
+                </p>
+              </div>
+            </li>
+
+            <li class="experience__item">
+              <p class="experience__years">2021 — 2022</p>
+              <div class="experience__body">
+                <h3 class="experience__role">Junior Front-end Developer</h3>
+                <p class="experience__company">Studio</p>
+                <p class="experience__text">
+                  Supported the team with landing pages, e-commerce pages and component styling.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">© 2024 Robert Garcia. All rights reserved.</p>
+
+        <ul class="footer__socials" aria-label="Social links">
+          <li>
+            <a
+              class="social-link"
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn (opens in a new tab)"
+            >
+              <img src="/icons/linkedin.svg" alt="" width="20" height="20" />
+            </a>
+          </li>
+          <li>
+            <a
+              class="social-link"
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub (opens in a new tab)"
+            >
+              <img src="/icons/github.svg" alt="" width="20" height="20" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

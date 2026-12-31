@@ -1,0 +1,80 @@
+@use '../base/variables' as *;
+
+.experience {
+  padding: 40px 0 64px;
+
+  @media (min-width: $breakpoint-md) {
+    padding: 64px 0 100px;
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    padding: 100px 0 140px;
+  }
+
+  &__title {
+    font-size: 36px;
+    margin-bottom: 32px;
+
+    @media (min-width: $breakpoint-md) {
+      font-size: 48px;
+      margin-bottom: 48px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid $color-border;
+
+    @media (min-width: $breakpoint-md) {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 32px;
+    }
+  }
+
+  &__years {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: $color-accent;
+    white-space: nowrap;
+
+    @media (min-width: $breakpoint-md) {
+      flex: 0 0 200px;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__role {
+    font-family: $font-base;
+    font-weight: 600;
+    font-size: 18px;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  &__company {
+    font-size: 14px;
+    color: $color-text-muted;
+  }
+
+  &__text {
+    font-size: 14px;
+    color: $color-text-secondary;
+  }
+}

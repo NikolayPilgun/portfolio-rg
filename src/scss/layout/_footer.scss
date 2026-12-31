@@ -1,1 +1,30 @@
 @use '../base/variables' as *;
+
+.footer {
+  padding: 24px 0 32px;
+  border-top: 1px solid $color-border;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @media (min-width: $breakpoint-md) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+  }
+
+  &__copy {
+    font-size: 14px;
+    color: $color-text-muted;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
