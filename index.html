@@ -11,6 +11,7 @@
     />
   </head>
   <body>
+    <!-- Header -->
     <header class="header" id="header">
       <div class="container header__inner">
         <a href="index.html" class="header__logo" aria-label="Robert Garcia — home">
@@ -51,7 +52,62 @@
     </nav>
 
     <main>
-      <!-- секции на следующих шагах -->
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title" id="hero-title">
+              Hi, I am<br />
+              Robert Garcia.
+            </h1>
+
+            <p class="hero__lead">
+              A Sydney based front-end developer passionate about building accessible and user
+              friendly websites.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact">Contact me</a>
+
+              <ul class="hero__socials" aria-label="Social links">
+                <li>
+                  <a
+                    class="social-link"
+                    href="https://www.linkedin.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn (opens in a new tab)"
+                  >
+                    <img src="/icons/linkedin.svg" alt="" width="24" height="24" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="social-link"
+                    href="https://github.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub (opens in a new tab)"
+                  >
+                    <img src="/icons/github.svg" alt="" width="24" height="24" />
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <img
+              class="hero__photo"
+              src="/images/hero.png"
+              alt="Robert Garcia, front-end developer"
+              width="600"
+              height="700"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </section>
     </main>
 
     <script type="module" src="/src/js/main.js"></script>
