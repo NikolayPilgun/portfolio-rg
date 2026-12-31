@@ -81,3 +81,6 @@ if (burger && menu) {
     }
   });
 }
+import { initContactForm } from './contact-form';
+
+initContactForm();

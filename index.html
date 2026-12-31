@@ -269,6 +269,158 @@
           </ul>
         </div>
       </section>
+      <!-- About -->
+      <section class="about" aria-labelledby="about-title">
+        <div class="container about__inner">
+          <div class="about__content">
+            <h2 class="about__title" id="about-title">About me</h2>
+            <p class="about__text">
+              I am a front-end developer based in Sydney looking for exciting opportunities. Has
+              Mechanical Engineering background. Likes to focus on accessibility when developing.
+            </p>
+            <a class="btn btn--primary" href="about.html">More about me</a>
+          </div>
+
+          <div class="about__media">
+            <img
+              class="about__photo"
+              src="/images/about.jpg"
+              alt="Robert Garcia with arms crossed"
+              width="600"
+              height="700"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Contact -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__inner">
+          <div class="contact__content">
+            <h2 class="contact__title" id="contact-title">Let’s connect</h2>
+            <p class="contact__text">
+              Say hello at
+              <a class="contact__email" href="mailto:robertgarcia@gmail.com">
+                robertgarcia@gmail.com
+              </a>
+            </p>
+            <p class="contact__text">
+              For more info, here’s my
+              <a
+                class="contact__resume"
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                resume
+              </a>
+            </p>
+
+            <ul class="contact__socials" aria-label="Social links">
+              <li>
+                <a
+                  class="social-link"
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn (opens in a new tab)"
+                >
+                  <img src="/icons/linkedin.svg" alt="" width="20" height="20" />
+                </a>
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub (opens in a new tab)"
+                >
+                  <img src="/icons/github.svg" alt="" width="20" height="20" />
+                </a>
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://x.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="X (opens in a new tab)"
+                >
+                  <img src="/icons/x.svg" alt="" width="20" height="20" />
+                </a>
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram (opens in a new tab)"
+                >
+                  <img src="/icons/instagram.svg" alt="" width="20" height="20" />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="contact-form__field">
+              <label class="contact-form__label" for="cf-name">Name</label>
+              <input
+                class="contact-form__input"
+                id="cf-name"
+                name="name"
+                type="text"
+                placeholder="John Doe"
+                autocomplete="name"
+                required
+              />
+              <p class="contact-form__error" data-error-for="cf-name"></p>
+            </div>
+
+            <div class="contact-form__field">
+              <label class="contact-form__label" for="cf-email">Email</label>
+              <input
+                class="contact-form__input"
+                id="cf-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+              <p class="contact-form__error" data-error-for="cf-email"></p>
+            </div>
+
+            <div class="contact-form__field">
+              <label class="contact-form__label" for="cf-subject">Subject</label>
+              <input
+                class="contact-form__input"
+                id="cf-subject"
+                name="subject"
+                type="text"
+                required
+              />
+              <p class="contact-form__error" data-error-for="cf-subject"></p>
+            </div>
+
+            <div class="contact-form__field">
+              <label class="contact-form__label" for="cf-message">Message</label>
+              <textarea
+                class="contact-form__input contact-form__textarea"
+                id="cf-message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+              <p class="contact-form__error" data-error-for="cf-message"></p>
+            </div>
+
+            <button class="contact-form__submit" type="submit">Submit</button>
+            <p class="contact-form__status" data-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
     </main>
 
     <script type="module" src="/src/js/main.js"></script>
